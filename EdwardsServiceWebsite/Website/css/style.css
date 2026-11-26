@@ -1,0 +1,230 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    padding: 50px 20px;
+}
+
+/* Give the gallery more room */
+.projects-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.projects-section h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.projects-intro {
+    color: #000000;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border: 2px solid #2600ff;
+    border-top: 6px solid #ff0000;
+    border-radius: 10px;
+    padding: 26px;
+    box-shadow: 0 4px 12px rgba(255, 0, 0, 0.25);
+}
+
+.project-card h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+    Color: red;
+}
+
+/* Increase spacing between the two photos */
+.photo-pair {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 16px;
+    width: 100%;
+}
+
+/* Allow each photo to grow larger */
+.photo {
+    flex: 1;
+    min-width: 0;
+    max-width: 280px;
+}
+
+/* Keep before slightly left and after slightly right */
+.photo.before {
+    transform: translateX(-4px);
+}
+
+.photo.after {
+    transform: translateX(4px);
+}
+
+/* Make the photos clear and consistent */
+.photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+/* Before and after labels */
+.photo-label {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.before .photo-label {
+    background-color: #ffffff;
+    color: #2010ff;
+}
+
+.after .photo-label {
+    background-color: #ffffff;
+    color: #ff0000;
+}
+
+/* Tablets and smaller screens */
+@media (max-width: 750px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+        max-width: 540px;
+        margin: 0 auto;
+    }
+
+    .projects-section h1 {
+        font-size: 28px;
+    }
+
+    .photo {
+        max-width: 230px;
+    }
+}
+
+/* Phones */
+@media (max-width: 400px) {
+    body {
+        padding: 30px 12px;
+    }
+
+    .project-card {
+        padding: 14px;
+    }
+
+    .photo-pair {
+        gap: 8px;
+    }
+
+    .photo-label {
+        padding: 5px 7px;
+        font-size: 11px;
+    }
+}
+
+.top-bar-american {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 60px;
+    border-top: 5px solid rgb(255, 0, 0);
+    border-bottom: 5px solid rgb(0, 60, 255);
+    background-color: white;
+    position: relative;
+    min-height: 120px;
+    font-family: Verdana, sans-serif;
+    text-align: center;
+}
+
+.gallery-button-container {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+    box-sizing: border-box;
+}
+
+.gallery-button {
+    display: block;
+    background-color: #ff3c3c;
+    color: white;
+    padding: 15px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #ff3c3c;
+    border-radius: 6px;
+    text-align: center;
+    transition: 0.3s ease;
+    justify-content: center;
+    font-family: Verdana, sans-serif;
+}
+
+.gallery-button:hover {
+    background-color: white;
+    color: #ff3c3c;
+    transform: translateY(-3px);
+}
+
+.bottom-bar-american {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1px 1px;
+    border-top: 5px solid rgb(255, 0, 0);
+    border-bottom: 5px solid rgb(0, 60, 255);
+    background-color: white;
+    position: center;
+    min-height: 50px;
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    color: red
+}
+
+.bottom-bar-american-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1px 1px;
+    border-top: 5px solid rgb(255, 0, 0);
+    border-bottom: 5px solid rgb(0, 60, 255);
+    background-color: white;
+    position: center;
+    min-height: 50px;
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    color: blue
+}
+
+.top-bar-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
